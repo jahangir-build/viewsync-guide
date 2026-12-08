@@ -15,3 +15,10 @@ Choose a visible moment that appears in both clips, such as a scene cut or start
 If a video fails to load, check whether it can be embedded. If playback stutters, start with two players and reduce video quality in each YouTube player. Mute one player when both audio tracks overlap.
 
 For more detail, see the [ViewSync setup guide](https://viewssync.com/guides) and [FAQ](https://viewssync.com/faq).
+
+## Tutorials by use case
+
+- [Sync a reaction video with its source](https://viewssync.com/blog/multiple-youtube-viewer) to line up the action and commentary before reviewing an edit.
+- [Watch multicam footage in sync](https://viewssync.com/blog/youtube-multi-view) to compare angles on the same timeline.
+- [Watch YouTube Shorts side by side](https://viewssync.com/blog/watch-multiple-youtube-videos-at-once) to review vertical framing, captions, and openings.
+- [Troubleshoot sync drift](https://viewssync.com/blog/viewsync-multiple-youtube-viewer) to identify buffering, offset errors, and cuts between recordings.
